@@ -3,7 +3,7 @@
 Summary:	A forward-pipe operator for R
 Name:		R-cran-%{modulename}
 Version:	2.0.5
-Release:	1
+Release:	2
 License:	MIT
 Group:		Applications/Math
 Source0:	https://cran.r-project.org/src/contrib/%{modulename}_%{fversion}.tar.gz
